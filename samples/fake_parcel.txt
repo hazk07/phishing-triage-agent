@@ -1,0 +1,5 @@
+From: Parcel Team <delivery@parcel-redeliver.example>
+Subject: Your parcel is on hold
+
+We could not deliver your parcel. Pay the 1.99 redelivery fee within 12 hours
+or it will be returned: http://parcel-redeliver.example/pay
