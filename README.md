@@ -18,6 +18,19 @@ Run the tests (no key needed): `python -m unittest discover -s tests`
 
 Score it on 30 made-up messages (needs your key): `python evaluate.py`
 
+## Test results
+
+Tested on 30 made-up messages (15 scams, 15 safe) using `gemini-3.1-flash-lite`.
+
+- 27 of 30 correct
+- All 15 scams were flagged
+- 3 safe messages got "not sure": meeting notes, a reply to a job
+  application and a monthly statement notice
+- No safe message was called a scam
+
+This is a small set of short, fairly clear examples written for this project,
+so real messages are likely to be harder.
+
 ## Safety
 
 - The message is treated as untrusted data, to resist prompt injection
@@ -28,6 +41,6 @@ Score it on 30 made-up messages (needs your key): `python evaluate.py`
 
 ## To do
 
-- Publish the test score and what it got wrong
+- Add harder test examples, such as scams with no links or urgency
 - Check links against a known bad list
 - Simple web page with a usage limit
