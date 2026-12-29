@@ -12,7 +12,9 @@ Needs Python 3.9 or newer. No packages to install.
 
 1. Get a free key from https://aistudio.google.com/apikey
 2. Copy `.env.example` to `.env` and paste your key in
-3. `python agent.py samples/fake_parcel.txt`
+3. `python app.py`, then open http://127.0.0.1:8000 and paste a message
+
+Or check a text file: `python agent.py samples/fake_parcel.txt`
 
 Run the tests (no key needed): `python -m unittest discover -s tests`
 
@@ -43,4 +45,4 @@ so real messages are likely to be harder.
 
 - Add harder test examples, such as scams with no links or urgency
 - Check links against a known bad list
-- Simple web page with a usage limit
+- Host a live demo with a usage limit
