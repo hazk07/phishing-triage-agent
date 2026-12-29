@@ -65,6 +65,10 @@ def call_gemini(contents):
                 time.sleep(10 * (attempt + 1))
                 continue
             raise RuntimeError(f"Gemini error {error.code}: {error.read().decode()[:300]}")
+        except (TimeoutError, urllib.error.URLError):
+            if attempt == 2:
+                raise
+            time.sleep(10 * (attempt + 1))
 
 
 def run_tool(name, args):
