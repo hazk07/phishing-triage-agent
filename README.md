@@ -16,6 +16,8 @@ Needs Python 3.9 or newer. No packages to install.
 
 Run the tests (no key needed): `python -m unittest discover -s tests`
 
+Score it on 30 made-up messages (needs your key): `python evaluate.py`
+
 ## Safety
 
 - The message is treated as untrusted data, to resist prompt injection
@@ -26,6 +28,6 @@ Run the tests (no key needed): `python -m unittest discover -s tests`
 
 ## To do
 
-- Test set of about 30 examples, with the score and mistakes published
+- Publish the test score and what it got wrong
 - Check links against a known bad list
 - Simple web page with a usage limit
